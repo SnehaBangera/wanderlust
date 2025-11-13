@@ -15,9 +15,7 @@ WanderLust is a web application built to help users explore and book travel dest
 To get started with the project locally, follow these steps:
 
 1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/vam-luffy/wanderLust.git
-   ```
+   
 Install dependencies: Navigate to the project directory and run the following command to install required dependencies:
 
 bash
